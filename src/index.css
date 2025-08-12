@@ -11,3 +11,14 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.square{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    place-content: center;
+    border-radius: 0.25rem;
+    display: grid;
+}
+.square p{
+  text-align: center;
+}

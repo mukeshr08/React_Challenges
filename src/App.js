@@ -1,23 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from "react";
+import InputText from "./InputText";
+import InputTextBg from "./InputTextBg";
+
+
 
 function App() {
+  const [Bg_color,SetBg_color]=useState('')
+  const [HexValue,SetHexValue]=useState('')
+  const [ChangeWhiteDark,SetChangeWhiteDark]=useState('')
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+        <InputTextBg
+          Bg_Color={Bg_color}
+          HexValue={HexValue}
+          ChangeWhiteDark={ChangeWhiteDark}
+
+        />
+        <InputText
+            Bg_color={Bg_color}
+            SetBg_color={SetBg_color}
+            HexValue={HexValue}
+            SetHexValue={SetHexValue}
+            ChangeWhiteDark={ChangeWhiteDark}
+            SetChangeWhiteDark={SetChangeWhiteDark}
+        />
     </div>
   );
 }
